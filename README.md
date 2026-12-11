@@ -51,7 +51,7 @@ python Asynchronous/Asynchronous.py
 
 **ภาพผลลัพธ์การรัน:**
 
-![ผลลัพธ์ Multithreading](images/multithreading.png)
+![ผลลัพธ์ Multithreading](<img width="533" height="169" alt="Screenshot 2026-12-11 141223" src="https://github.com/user-attachments/assets/934796a0-0e85-4162-8528-37193dad60e6" />)
 
 **คำอธิบายภาพ:** จากภาพจะเห็นว่าข้อความ `Starting download` ของทุก URL เกิดขึ้นเกือบพร้อมกัน แสดงว่า Threads ทำงานพร้อมกัน ส่วนลำดับของ `Finished download` ไม่เรียงตามตอนเริ่ม เพราะแต่ละ Thread เสร็จไม่พร้อมกัน และบรรทัดสุดท้าย `All downloads completed.` แสดงหลังจาก `join()` รอครบทุก Thread แล้ว (Status Code 403 และ 429 มาจากฝั่งเซิร์ฟเวอร์ที่จำกัดคำขอ ไม่ใช่ข้อผิดพลาดของโปรแกรม)
 
